@@ -53,5 +53,25 @@
   "text_link_rapidocr": "Projet RapidOCR",
   "text_link_modelscope": "Ressources de modèles ModelScope",
   "text_link_onnx_runtime": "ONNX Runtime",
-  "text_link_opencv": "OpenCV"
+  "text_link_opencv": "OpenCV",
+  "instruction_p_what": "Rapid OCR (PP-OCRv6 Small) reconnaît le texte affiché à l'écran ou contenu dans des images pour les scripts AutoJs6, entièrement hors ligne sur l'appareil. Il peut renvoyer le texte seul, ou aussi la confiance et la position de chaque fragment de texte, pour trouver du texte à l'écran ou lire le contenu d'images.",
+  "instruction_h3_start": "Prise en main",
+  "instruction_start_steps": [
+    "Vérifiez que ce plugin est activé dans le centre des plugins d'AutoJs6.",
+    "Appelez `ocr.rapid()` dans un script pour reconnaître l'écran actuel, ou `ocr.rapid(\"chemin/vers/image\")` pour reconnaître un fichier image; voir les exemples ci-dessous."
+  ],
+  "instruction_h3_script": "Utilisation dans les scripts",
+  "instruction_p_script_screen": "Reconnaître le texte de l'écran actuel et renvoyer un tableau de chaînes (la première exécution demande l'autorisation de capture d'écran):",
+  "instruction_p_script_file": "Reconnaître le texte d'un fichier image:",
+  "instruction_p_script_detect": "Utilisez `detect` lorsque la confiance et la position sont aussi nécessaires; chaque résultat contient le texte, sa confiance et son rectangle englobant:",
+  "instruction_script_notes": [
+    "PP-OCRv6 Small est un modèle multilingue qui reconnaît le chinois simplifié, le chinois traditionnel, l'anglais, le japonais et de nombreuses langues à alphabet latin sans option de langue.",
+    "Lorsque plusieurs plugins Rapid OCR sont installés, celui utilisé par défaut se règle dans \"Priorité de variante\" sur l'écran des paramètres de ce plugin, ou s'indique à chaque appel, par exemple `ocr.rapid(\"./test.png\", { variant: \"v6\" })`."
+  ],
+  "instruction_h3_requirements": "Prérequis",
+  "instruction_requirements": [
+    "Android 7.0 ou version ultérieure et AutoJs6 6.8.0 ou version ultérieure.",
+    "La reconnaissance de l'écran nécessite d'autoriser AutoJs6 à capturer l'écran."
+  ],
+  "instruction_p_more": "Pour d'autres usages, comme les zones de reconnaissance et le filtrage des résultats, consultez le chapitre [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) de la documentation AutoJs6."
 }

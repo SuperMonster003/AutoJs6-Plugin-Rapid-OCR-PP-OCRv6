@@ -1,31 +1,41 @@
-# 플러그인 안내
+Rapid OCR (PP-OCRv6 Small) 플러그인은 AutoJs6 스크립트를 위해 화면이나 이미지 속 글자를 인식하며, 인식은 기기에서 완전히 오프라인으로 이루어집니다. 글자만 가져올 수도 있고, 각 텍스트의 신뢰도와 위치도 함께 가져올 수도 있어 화면에서 글자를 찾거나 이미지 내용을 읽는 데 쓸 수 있습니다.
 
-## 식별 정보
+### 시작하기
 
-- 액션: `org.autojs.plugin.PADDLE_OCR`
-- 엔진: `rapid-ocr`
-- 변형: `pp-ocrv6`
-- 플러그인 ID: `rapid-ocr-pp-ocrv6`
+1. AutoJs6 플러그인 센터에서 이 플러그인이 사용 설정되어 있는지 확인합니다.
+2. 스크립트에서 `ocr.rapid()`을 호출하면 현재 화면을 인식하고, `ocr.rapid("이미지 경로")`를 호출하면 이미지 파일을 인식합니다. 예시는 아래를 참고하세요.
 
-## 인식
+### 스크립트에서 사용하기
 
-- `recognizeText` 는 인식된 텍스트 문자열 목록을 반환합니다.
-- `detect` 는 텍스트, 신뢰도, 경계 사각형이 포함된 감지 블록 목록을 반환합니다.
+현재 화면의 글자를 인식하여 문자열 배열을 반환합니다 (처음 실행할 때 화면 캡처 권한을 요청합니다):
 
-## 입력
+```js
+let texts = ocr.rapid();
+console.log(texts);
+```
 
-- 인코딩된 이미지는 제공된 파일 디스크립터에서 디코딩됩니다.
-- raw 입력은 너비, 높이, 행 스트라이드 메타데이터와 함께 ARGB_8888 픽셀을 사용합니다.
+이미지 파일 속 글자를 인식합니다:
 
-## 옵션
+```js
+let texts = ocr.rapid("./test.png");
+console.log(texts);
+```
 
-- `maxSideLen` 은 `OcrOptions.detLongSize` 에 대응하며 감지에 사용할 이미지의 최대 변 길이를 제어합니다. 기본값은 1024 입니다.
-- `scoreThreshold` 는 `OcrOptions.scoreThreshold` 에 대응하며 허용할 최소 감지 점수를 제어합니다. 기본값은 0.5 입니다.
+신뢰도와 위치도 필요하면 `detect`를 사용합니다. 각 결과에는 글자, 신뢰도, 사각형 범위가 들어 있습니다:
 
-## 언어
+```js
+let results = ocr.rapid.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
 
-- PP-OCRv6 Small은 단일 다국어 모델이며 언어 옵션 없이 중국어 간체, 중국어 번체, 영어, 일본어 및 여러 라틴 문자 언어를 인식합니다.
+- PP-OCRv6 Small은 다국어 모델이어서 언어를 지정하지 않아도 중국어 간체, 중국어 번체, 영어, 일본어 및 여러 라틴 문자 언어를 인식합니다.
+- Rapid OCR 플러그인이 여러 개 설치되어 있으면 기본으로 쓸 플러그인을 이 플러그인 설정 화면의 "변형 우선순위"에서 조정할 수 있으며, 호출할 때 지정할 수도 있습니다. 예: `ocr.rapid("./test.png", { variant: "v6" })`.
 
-## 라이선스
+### 요구 사항
 
-- OCR 모델은 RapidOCR이 변환한 PaddleOCR 모델이며 Apache-2.0 라이선스를 따릅니다. 서드파티 라이선스 전문은 APK의 `assets/licenses/`에 포함되어 있습니다.
+- Android 7.0 이상, AutoJs6 6.8.0 이상.
+- 화면을 인식하려면 AutoJs6의 화면 캡처를 허용해야 합니다.
+
+인식 영역 지정, 결과 필터링 등 더 많은 사용법은 AutoJs6 문서의 [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) 장을 참고하세요.

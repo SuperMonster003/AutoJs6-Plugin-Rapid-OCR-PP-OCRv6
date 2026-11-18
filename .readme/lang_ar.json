@@ -53,5 +53,25 @@
   "text_link_rapidocr": "مشروع RapidOCR",
   "text_link_modelscope": "أصول نماذج ModelScope",
   "text_link_onnx_runtime": "ONNX Runtime",
-  "text_link_opencv": "OpenCV"
+  "text_link_opencv": "OpenCV",
+  "instruction_p_what": "يتعرف Rapid OCR (PP-OCRv6 Small) على النصوص في الشاشة أو في الصور لسكربتات AutoJs6, ويتم التعرف بالكامل دون اتصال على الجهاز. يمكنه إرجاع النص فقط, أو إرجاع درجة الثقة والموضع لكل جزء من النص أيضا, للبحث عن النص في الشاشة أو قراءة محتوى الصور.",
+  "instruction_h3_start": "البدء",
+  "instruction_start_steps": [
+    "تأكد من تفعيل هذه الإضافة في مركز الإضافات في AutoJs6.",
+    "استدع `ocr.rapid()` في السكربت للتعرف على الشاشة الحالية, أو `ocr.rapid(\"path/to/image\")` للتعرف على ملف صورة, وانظر الأمثلة أدناه."
+  ],
+  "instruction_h3_script": "الاستخدام في السكربتات",
+  "instruction_p_script_screen": "التعرف على النص في الشاشة الحالية وإرجاع مصفوفة من النصوص (يطلب التشغيل الأول إذن التقاط الشاشة):",
+  "instruction_p_script_file": "التعرف على النص في ملف صورة:",
+  "instruction_p_script_detect": "استخدم `detect` عند الحاجة إلى درجة الثقة والموضع أيضا, وتحتوي كل نتيجة على النص ودرجة ثقته والمستطيل المحيط به:",
+  "instruction_script_notes": [
+    "PP-OCRv6 Small نموذج متعدد اللغات يتعرف دون تحديد اللغة على الصينية المبسطة والصينية التقليدية والإنجليزية واليابانية والعديد من اللغات المكتوبة بالحروف اللاتينية.",
+    "عند تثبيت عدة إضافات Rapid OCR, يمكن ضبط الإضافة المستخدمة افتراضيا من \"أولوية المتغير\" في صفحة إعدادات هذه الإضافة, أو تحديدها عند كل استدعاء, مثل `ocr.rapid(\"./test.png\", { variant: \"v6\" })`."
+  ],
+  "instruction_h3_requirements": "المتطلبات",
+  "instruction_requirements": [
+    "Android 7.0 أو أحدث, وAutoJs6 6.8.0 أو أحدث.",
+    "يتطلب التعرف على الشاشة السماح لـ AutoJs6 بالتقاط الشاشة."
+  ],
+  "instruction_p_more": "لمزيد من طرق الاستخدام, مثل مناطق التعرف وتصفية النتائج, راجع فصل [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) في وثائق AutoJs6."
 }

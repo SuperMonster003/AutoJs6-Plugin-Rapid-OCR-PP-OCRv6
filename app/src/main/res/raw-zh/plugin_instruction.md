@@ -1,31 +1,41 @@
-# 插件说明
+Rapid OCR (PP-OCRv6 Small) 为 AutoJs6 脚本识别屏幕或图片中的文字, 识别在本机离线完成. 可以仅获取文字, 也可以同时获取每段文字的置信度与位置, 用于查找界面上的文字或读取图片内容.
 
-## 身份信息
+### 开始使用
 
-- Action: `org.autojs.plugin.PADDLE_OCR`
-- Engine: `rapid-ocr`
-- Variant: `pp-ocrv6`
-- Plugin ID: `rapid-ocr-pp-ocrv6`
+1. 确认 AutoJs6 插件中心里本插件已启用.
+2. 在脚本中调用 `ocr.rapid()` 识别当前屏幕, 或调用 `ocr.rapid("图片路径")` 识别图片文件, 示例见下文.
 
-## 识别
+### 在脚本中使用
 
-- `recognizeText` 返回识别文本字符串列表.
-- `detect` 返回包含文本, 置信度和边界矩形的检测块列表.
+识别当前屏幕上的文字, 返回文字数组 (首次运行时会请求截图权限):
 
-## 输入
+```js
+let texts = ocr.rapid();
+console.log(texts);
+```
 
-- 编码图像从提供的文件描述符解码.
-- raw 输入使用 ARGB_8888 像素以及宽度, 高度和行跨度元数据.
+识别图片文件中的文字:
 
-## 选项
+```js
+let texts = ocr.rapid("./test.png");
+console.log(texts);
+```
 
-- `maxSideLen` 对应 `OcrOptions.detLongSize`, 控制检测使用的图像最大边长. 默认值为 1024.
-- `scoreThreshold` 对应 `OcrOptions.scoreThreshold`, 控制可接受的最低检测分数. 默认值为 0.5.
+需要置信度与位置时改用 `detect`, 每项结果包含文字, 置信度与矩形范围:
 
-## 语言
+```js
+let results = ocr.rapid.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
 
-- PP-OCRv6 Small 是单一的多语言模型, 无需语言选项即可识别简体中文, 繁体中文, 英文, 日文以及多种拉丁字母语言.
+- PP-OCRv6 Small 是多语言模型, 无需指定语言即可识别简体中文, 繁体中文, 英文, 日文以及多种拉丁字母语言.
+- 安装了多个 Rapid OCR 插件时, 默认使用的插件可以在本插件设置页的 "变体优先级" 中调整; 也可以在调用时指定, 例如 `ocr.rapid("./test.png", { variant: "v6" })`.
 
-## 许可
+### 运行要求
 
-- OCR 模型为 RapidOCR 转换的 PaddleOCR 模型, 采用 Apache-2.0 许可. 第三方许可全文打包在 APK 的 `assets/licenses/` 目录中.
+- Android 7.0 或更高版本, AutoJs6 6.8.0 或更高版本.
+- 识别屏幕时需要允许 AutoJs6 截图.
+
+更多用法 (识别区域, 结果筛选等) 见 AutoJs6 文档的 [光学字符识别 (OCR)](https://docs.autojs6.com/#/ocr) 章节.

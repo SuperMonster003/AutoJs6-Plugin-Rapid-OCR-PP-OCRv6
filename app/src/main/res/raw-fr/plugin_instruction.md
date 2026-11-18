@@ -1,31 +1,41 @@
-# Instructions du plugin
+Rapid OCR (PP-OCRv6 Small) reconnaît le texte affiché à l'écran ou contenu dans des images pour les scripts AutoJs6, entièrement hors ligne sur l'appareil. Il peut renvoyer le texte seul, ou aussi la confiance et la position de chaque fragment de texte, pour trouver du texte à l'écran ou lire le contenu d'images.
 
-## Identité
+### Prise en main
 
-- Action: `org.autojs.plugin.PADDLE_OCR`
-- Moteur: `rapid-ocr`
-- Variante: `pp-ocrv6`
-- ID du plugin: `rapid-ocr-pp-ocrv6`
+1. Vérifiez que ce plugin est activé dans le centre des plugins d'AutoJs6.
+2. Appelez `ocr.rapid()` dans un script pour reconnaître l'écran actuel, ou `ocr.rapid("chemin/vers/image")` pour reconnaître un fichier image; voir les exemples ci-dessous.
 
-## Reconnaissance
+### Utilisation dans les scripts
 
-- `recognizeText` renvoie une liste de chaînes de texte reconnues.
-- `detect` renvoie les blocs détectés avec le texte, le niveau de confiance et les limites.
+Reconnaître le texte de l'écran actuel et renvoyer un tableau de chaînes (la première exécution demande l'autorisation de capture d'écran):
 
-## Entrée
+```js
+let texts = ocr.rapid();
+console.log(texts);
+```
 
-- Les images encodées sont décodées depuis le descripteur de fichier fourni.
-- L'entrée raw utilise des pixels ARGB_8888 avec les métadonnées de largeur, de hauteur et de pas de ligne.
+Reconnaître le texte d'un fichier image:
 
-## Options
+```js
+let texts = ocr.rapid("./test.png");
+console.log(texts);
+```
 
-- `maxSideLen` correspond à `OcrOptions.detLongSize` et contrôle la longueur maximale du côté de l'image utilisé pour la détection. La valeur par défaut est 1024.
-- `scoreThreshold` correspond à `OcrOptions.scoreThreshold` et contrôle le score de détection minimal accepté. La valeur par défaut est 0.5.
+Utilisez `detect` lorsque la confiance et la position sont aussi nécessaires; chaque résultat contient le texte, sa confiance et son rectangle englobant:
 
-## Langues
+```js
+let results = ocr.rapid.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
 
-- PP-OCRv6 Small est un modèle multilingue unique. Il reconnaît le chinois simplifié, le chinois traditionnel, l'anglais, le japonais et de nombreuses langues à écriture latine sans option de langue.
+- PP-OCRv6 Small est un modèle multilingue qui reconnaît le chinois simplifié, le chinois traditionnel, l'anglais, le japonais et de nombreuses langues à alphabet latin sans option de langue.
+- Lorsque plusieurs plugins Rapid OCR sont installés, celui utilisé par défaut se règle dans "Priorité de variante" sur l'écran des paramètres de ce plugin, ou s'indique à chaque appel, par exemple `ocr.rapid("./test.png", { variant: "v6" })`.
 
-## Licences
+### Prérequis
 
-- Les modèles OCR sont des modèles PaddleOCR convertis par RapidOCR et placés sous licence Apache-2.0. Les textes des licences tierces sont inclus dans l'APK sous `assets/licenses/`.
+- Android 7.0 ou version ultérieure et AutoJs6 6.8.0 ou version ultérieure.
+- La reconnaissance de l'écran nécessite d'autoriser AutoJs6 à capturer l'écran.
+
+Pour d'autres usages, comme les zones de reconnaissance et le filtrage des résultats, consultez le chapitre [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) de la documentation AutoJs6.
