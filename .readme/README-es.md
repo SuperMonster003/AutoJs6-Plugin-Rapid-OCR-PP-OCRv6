@@ -146,6 +146,13 @@ El código fuente del plugin se distribuye bajo MPL-2.0. Los modelos y el diccio
 
 ******
 
+# v1.0.7
+
+###### 2026/12/03
+
+* `Mejora` Se reescribieron las instrucciones del Centro de plugins en tres partes: primeros pasos, uso en scripts y requisitos
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 # v1.0.6
 
 ###### 2026/10/10
@@ -168,19 +175,6 @@ El código fuente del plugin se distribuye bajo MPL-2.0. Los modelos y el diccio
 
 * `Corrección` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
 * `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
-
-# v1.0.4
-
-###### 2026/09/13
-
-* `Corrección` Acumulación de referencias locales JNI al convertir muchos bloques de texto, que podía desbordar la tabla de referencias en Android 7.x _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Corrección` Búferes nativos y referencias JNI temporales retenidos al convertir cadenas durante la inicialización, y manejo incorrecto de cadenas vacías _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Corrección` La versión y las ABI del centro de complementos coinciden con el APK instalado
-* `Corrección` La imagen codificada admite hasta 64 MiB mediante descriptores de archivo y tuberías
-* `Corrección` Las fechas de versión mantienen un formato uniforme en inglés
-* `Mejora` Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga
-* `Mejora` Las imágenes admiten hasta 16777216 píxeles; los búferes de imagen sin procesar se limitan a 64 MiB
-* `Mejora` Ampliar el empaquetado de ABI nativas y los metadatos del complemento a arm64-v8a, armeabi-v7a, x86 y x86_64, con APK universales e individuales coherentes
 
 ##### Para consultar más historial de versiones
 

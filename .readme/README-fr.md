@@ -146,6 +146,13 @@ Le code source du plugin est sous licence MPL-2.0. Les modèles et le dictionnai
 
 ******
 
+# v1.0.7
+
+###### 2026/12/03
+
+* `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en trois parties: prise en main, utilisation dans les scripts et prérequis
+* `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
+
 # v1.0.6
 
 ###### 2026/10/10
@@ -168,19 +175,6 @@ Le code source du plugin est sous licence MPL-2.0. Les modèles et le dictionnai
 
 * `Correctif` Avertissements de lecture SDK XML v4 avec AGP 9.1 et contrôles d'alignement natif des APK déclenchés par erreur lors de l'assemblage des tests unitaires JVM, avec les plugins de compilation partagés 1.8.3
 * `Amélioration` compileSdk et targetSdk passent à 37 (Android 17) ; le comportement du plugin ne dépend pas de la nouvelle cible
-
-# v1.0.4
-
-###### 2026/09/13
-
-* `Correctif` Accumulation de références locales JNI lors de la conversion de nombreux blocs de texte, pouvant saturer la table de références sous Android 7.x _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Correctif` Tampons natifs et références JNI temporaires conservés lors de la conversion des chaînes pendant l'initialisation, et traitement incorrect des chaînes vides _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Correctif` Les informations de version et d'ABI du centre des plugins correspondent à l'APK installé
-* `Correctif` Les images encodées sont limitées à 64 MiB avec prise en charge des fichiers et des tubes
-* `Correctif` Les dates de version utilisent un format anglais uniforme
-* `Amélioration` Validation des versions, signatures et variantes complètes des APK avant la création des fichiers à télécharger
-* `Amélioration` Les images peuvent contenir jusqu'à 16777216 pixels; les tampons bruts sont limités à 64 MiB
-* `Amélioration` Étendre les ABI natives et les métadonnées du plugin à arm64-v8a, armeabi-v7a, x86 et x86_64, avec des APK universels et par ABI cohérents
 
 ##### Pour consulter davantage d'historique des versions
 

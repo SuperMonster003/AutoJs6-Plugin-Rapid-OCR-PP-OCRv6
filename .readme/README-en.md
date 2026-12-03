@@ -146,6 +146,13 @@ The plugin source code is licensed under MPL-2.0. The bundled PP-OCRv6 models an
 
 ******
 
+# v1.0.7
+
+###### 2026/12/03
+
+* `Improvement` Rewrote the instructions shown in Plugin Center in three parts: getting started, using it in scripts and requirements
+* `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 # v1.0.6
 
 ###### 2026/10/10
@@ -168,19 +175,6 @@ The plugin source code is licensed under MPL-2.0. The bundled PP-OCRv6 models an
 
 * `Fix` SDK XML v4 parsing warnings with AGP 9.1 and APK native alignment checks incorrectly triggered by JVM unit-test assembly tasks, using shared build plugins 1.8.3
 * `Improvement` Raise compileSdk and targetSdk to 37 (Android 17); the plugin's behavior does not depend on the new target
-
-# v1.0.4
-
-###### 2026/09/13
-
-* `Fix` JNI local references accumulated when converting many text blocks, potentially overflowing the reference table on Android 7.x _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Fix` Native buffers and temporary JNI references retained during initialization string conversion, and incorrect handling of empty strings _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
-* `Fix` Plugin center version and ABI information matches the installed plugin APK
-* `Fix` Encoded image input is limited to 64 MiB and supports file descriptors and pipes
-* `Fix` Version dates use a consistent English format
-* `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts
-* `Improvement` Images may contain at most 16777216 pixels; raw image buffers are limited to 64 MiB
-* `Improvement` Extend native ABI packaging and plugin metadata to arm64-v8a, armeabi-v7a, x86 and x86_64, with matching universal and per-ABI APKs
 
 ##### For more release history
 
