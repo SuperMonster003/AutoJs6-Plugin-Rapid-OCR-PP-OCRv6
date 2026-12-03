@@ -148,7 +148,7 @@ Le code source du plugin est sous licence MPL-2.0. Les modèles et le dictionnai
 
 # v1.0.7
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en trois parties: prise en main, utilisation dans les scripts et prérequis
 * `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)

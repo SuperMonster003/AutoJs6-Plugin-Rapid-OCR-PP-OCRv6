@@ -148,7 +148,7 @@ El código fuente del plugin se distribuye bajo MPL-2.0. Los modelos y el diccio
 
 # v1.0.7
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Mejora` Se reescribieron las instrucciones del Centro de plugins en tres partes: primeros pasos, uso en scripts y requisitos
 * `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)

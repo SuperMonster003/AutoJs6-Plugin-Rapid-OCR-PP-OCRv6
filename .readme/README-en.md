@@ -148,7 +148,7 @@ The plugin source code is licensed under MPL-2.0. The bundled PP-OCRv6 models an
 
 # v1.0.7
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Improvement` Rewrote the instructions shown in Plugin Center in three parts: getting started, using it in scripts and requirements
 * `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
