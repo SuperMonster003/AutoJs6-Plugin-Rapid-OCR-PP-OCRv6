@@ -173,8 +173,8 @@ PP-OCRv6 Small 為多語言模型, 可識別簡體中文, 繁體中文, 英文, 
 
 ###### 2026/09/13
 
-* `修復` 識別結果包含大量文本塊時, JNI 局部引用持續累積, 可能導致 Android 7.x 引用表溢出的問題 _[`issue #575`](http://issues.autojs6.com/575)_
-* `修復` 初始化字串轉換遺留原生緩衝區和 JNI 臨時引用, 以及空字串處理異常的問題 _[`issue #575`](http://issues.autojs6.com/575)_
+* `修復` 識別結果包含大量文本塊時, JNI 局部引用持續累積, 可能導致 Android 7.x 引用表溢出的問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
+* `修復` 初始化字串轉換遺留原生緩衝區和 JNI 臨時引用, 以及空字串處理異常的問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
 * `修復` 外掛中心顯示的版本與 ABI 資訊符合實際安裝的 APK
 * `修復` 編碼圖像最大為 64 MiB, 支援檔案描述符和管道傳輸
 * `修復` 版本日期保持統一的英文格式
@@ -228,7 +228,7 @@ libs/rapidocr/src/main/assets/models/
 
 ******
 
-- AutoJs6 OCR 文檔: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR 文檔: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - RapidOCR 項目: https://github.com/RapidAI/RapidOCR
 - ModelScope 模型資產: https://www.modelscope.cn/models/RapidAI/RapidOCR
 - ONNX Runtime: https://onnxruntime.ai/

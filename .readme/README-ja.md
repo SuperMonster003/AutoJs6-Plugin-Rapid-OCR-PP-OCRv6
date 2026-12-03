@@ -173,8 +173,8 @@ PP-OCRv6 Small は多言語モデルで, 簡体字中国語, 繁体字中国語,
 
 ###### 2026/09/13
 
-* `修正` 多数のテキストブロックの変換時に JNI ローカル参照が蓄積し, Android 7.x で参照テーブルがオーバーフローする可能性がある問題 _[`issue #575`](http://issues.autojs6.com/575)_
-* `修正` 初期化時の文字列変換でネイティブバッファと JNI 一時参照が残留する問題, および空文字列の処理が不正になる問題 _[`issue #575`](http://issues.autojs6.com/575)_
+* `修正` 多数のテキストブロックの変換時に JNI ローカル参照が蓄積し, Android 7.x で参照テーブルがオーバーフローする可能性がある問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
+* `修正` 初期化時の文字列変換でネイティブバッファと JNI 一時参照が残留する問題, および空文字列の処理が不正になる問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
 * `修正` プラグインセンターのバージョンと ABI 情報がインストール済み APK と一致
 * `修正` エンコード済み画像は 64 MiB まで対応し ファイル記述子とパイプを使用できます
 * `修正` バージョン日付は英語の統一形式で表示されます
@@ -228,7 +228,7 @@ libs/rapidocr/src/main/assets/models/
 
 ******
 
-- AutoJs6 OCR ドキュメント: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - RapidOCR プロジェクト: https://github.com/RapidAI/RapidOCR
 - ModelScope モデルアセット: https://www.modelscope.cn/models/RapidAI/RapidOCR
 - ONNX Runtime: https://onnxruntime.ai/

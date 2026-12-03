@@ -173,8 +173,8 @@ The plugin source code is licensed under MPL-2.0. The bundled PP-OCRv6 models an
 
 ###### 2026/09/13
 
-* `Fix` JNI local references accumulated when converting many text blocks, potentially overflowing the reference table on Android 7.x _[`issue #575`](http://issues.autojs6.com/575)_
-* `Fix` Native buffers and temporary JNI references retained during initialization string conversion, and incorrect handling of empty strings _[`issue #575`](http://issues.autojs6.com/575)_
+* `Fix` JNI local references accumulated when converting many text blocks, potentially overflowing the reference table on Android 7.x _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
+* `Fix` Native buffers and temporary JNI references retained during initialization string conversion, and incorrect handling of empty strings _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
 * `Fix` Plugin center version and ABI information matches the installed plugin APK
 * `Fix` Encoded image input is limited to 64 MiB and supports file descriptors and pipes
 * `Fix` Version dates use a consistent English format
@@ -228,7 +228,7 @@ libs/rapidocr/src/main/assets/models/
 
 ******
 
-- AutoJs6 OCR documentation: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR documentation: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - RapidOCR project: https://github.com/RapidAI/RapidOCR
 - ModelScope model assets: https://www.modelscope.cn/models/RapidAI/RapidOCR
 - ONNX Runtime: https://onnxruntime.ai/

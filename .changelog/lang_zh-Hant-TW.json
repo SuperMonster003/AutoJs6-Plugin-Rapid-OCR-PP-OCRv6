@@ -39,8 +39,8 @@
     "v1.0.4": {
       "released_date": "2026/09/13",
       "fix": [
-        "辨識結果包含大量文字區塊時, JNI 區域參照持續累積, 可能導致 Android 7.x 參照表溢位的問題 _[`issue #575`](http://issues.autojs6.com/575)_",
-        "初始化字串轉換遺留原生緩衝區和 JNI 暫存參照, 以及空字串處理異常的問題 _[`issue #575`](http://issues.autojs6.com/575)_",
+        "辨識結果包含大量文字區塊時, JNI 區域參照持續累積, 可能導致 Android 7.x 參照表溢位的問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_",
+        "初始化字串轉換遺留原生緩衝區和 JNI 暫存參照, 以及空字串處理異常的問題 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_",
         "外掛中心顯示的版本與 ABI 資訊符合實際安裝的 APK",
         "編碼影像最大為 64 MiB, 支援檔案描述元和管線傳輸",
         "版本日期保持統一的英文格式"

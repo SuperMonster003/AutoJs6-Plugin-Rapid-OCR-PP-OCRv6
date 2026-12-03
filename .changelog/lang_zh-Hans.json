@@ -39,8 +39,8 @@
     "v1.0.4": {
       "released_date": "2026/09/13",
       "fix": [
-        "识别结果包含大量文本块时, JNI 局部引用持续累积, 可能导致 Android 7.x 引用表溢出的问题 _[`issue #575`](http://issues.autojs6.com/575)_",
-        "初始化字符串转换遗留原生缓冲区和 JNI 临时引用, 以及空字符串处理异常的问题 _[`issue #575`](http://issues.autojs6.com/575)_",
+        "识别结果包含大量文本块时, JNI 局部引用持续累积, 可能导致 Android 7.x 引用表溢出的问题 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_",
+        "初始化字符串转换遗留原生缓冲区和 JNI 临时引用, 以及空字符串处理异常的问题 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_",
         "插件中心显示的版本及 ABI 信息与实际安装包不一致的问题",
         "编码图像的文件描述符及管道输入兼容性问题 (文件大小上限为 64 MiB)",
         "版本日期受构建环境语言影响, 未统一使用英文格式的问题"

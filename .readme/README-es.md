@@ -173,8 +173,8 @@ El código fuente del plugin se distribuye bajo MPL-2.0. Los modelos y el diccio
 
 ###### 2026/09/13
 
-* `Corrección` Acumulación de referencias locales JNI al convertir muchos bloques de texto, que podía desbordar la tabla de referencias en Android 7.x _[`issue #575`](http://issues.autojs6.com/575)_
-* `Corrección` Búferes nativos y referencias JNI temporales retenidos al convertir cadenas durante la inicialización, y manejo incorrecto de cadenas vacías _[`issue #575`](http://issues.autojs6.com/575)_
+* `Corrección` Acumulación de referencias locales JNI al convertir muchos bloques de texto, que podía desbordar la tabla de referencias en Android 7.x _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
+* `Corrección` Búferes nativos y referencias JNI temporales retenidos al convertir cadenas durante la inicialización, y manejo incorrecto de cadenas vacías _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
 * `Corrección` La versión y las ABI del centro de complementos coinciden con el APK instalado
 * `Corrección` La imagen codificada admite hasta 64 MiB mediante descriptores de archivo y tuberías
 * `Corrección` Las fechas de versión mantienen un formato uniforme en inglés
@@ -228,7 +228,7 @@ libs/rapidocr/src/main/assets/models/
 
 ******
 
-- Documentación OCR de AutoJs6: https://docs.autojs6.com/#/ocr
+- Documentación OCR de AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - Proyecto RapidOCR: https://github.com/RapidAI/RapidOCR
 - Recursos de modelos de ModelScope: https://www.modelscope.cn/models/RapidAI/RapidOCR
 - ONNX Runtime: https://onnxruntime.ai/

@@ -173,8 +173,8 @@ PP-OCRv6 Small은 다국어 모델로 중국어 간체, 중국어 번체, 영어
 
 ###### 2026/09/13
 
-* `수정` 많은 텍스트 블록을 변환할 때 JNI 로컬 참조가 누적되어 Android 7.x에서 참조 테이블이 넘칠 수 있는 문제 _[`issue #575`](http://issues.autojs6.com/575)_
-* `수정` 초기화 중 문자열 변환 시 네이티브 버퍼와 JNI 임시 참조가 남는 문제 및 빈 문자열 처리 오류 _[`issue #575`](http://issues.autojs6.com/575)_
+* `수정` 많은 텍스트 블록을 변환할 때 JNI 로컬 참조가 누적되어 Android 7.x에서 참조 테이블이 넘칠 수 있는 문제 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
+* `수정` 초기화 중 문자열 변환 시 네이티브 버퍼와 JNI 임시 참조가 남는 문제 및 빈 문자열 처리 오류 _[`issue #575`](https://github.com/SuperMonster003/AutoJs6/issues/575)_
 * `수정` 플러그인 센터의 버전과 ABI 정보가 설치된 APK와 일치
 * `수정` 인코딩된 이미지는 최대 64 MiB이며 파일 디스크립터와 파이프를 지원합니다
 * `수정` 버전 날짜를 일관된 영어 형식으로 표시
@@ -228,7 +228,7 @@ libs/rapidocr/src/main/assets/models/
 
 ******
 
-- AutoJs6 OCR 문서: https://docs.autojs6.com/#/ocr
+- AutoJs6 OCR 문서: https://supermonster003.github.io/AutoJs6-Documentation/#/ocr
 - RapidOCR 프로젝트: https://github.com/RapidAI/RapidOCR
 - ModelScope 모델 자산: https://www.modelscope.cn/models/RapidAI/RapidOCR
 - ONNX Runtime: https://onnxruntime.ai/
